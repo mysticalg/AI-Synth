@@ -77,3 +77,5 @@ cmake --build build-vst2 --config Release --target AISynth_VST
 ```
 
 If `VST2_SDK_DIR` is missing, CMake will warn and continue building VST3/Standalone only.
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
